@@ -5,8 +5,13 @@ A smartphone with high definition features.
 ## DESCRIPTION
 ### Autofocus Selfie with clarity
 The 44MP Ultra HD front camera captures exclusive portraits with depth and colour. It captures the details intricately.
-### Autofocus video capturing
+### Autofocus Video Capturing
 The autofocus front camera allows capturing moving objects without any haze. It offers you to capture every beautiful and priceless moment of your life. The autofocus aspect tracks your moving eye without any problem.
 ### Exclusive Night Selfie Feature: Aura Screen Light
-The 2.0 night selfie helps to capture beautiful photos flouting the darkness. This feature helps in noise cancellation and its multiple exposures clears and beautifies the overall brightness of your face.
- 
+The 2.0 night selfie helps to capture beautiful photos flouting the darkness. This feature helps in noise cancellation and its multiple exposures clear and beautifies the overall brightness of your face.
+### Magnificent Rear Camera intricating details
+The main rear camera integrated with 64MP allows capturing extraordinary photographs. It acknowledges the details even after over zooming.
+The rear camera is integrated with 64MP, 8MP and 2MP offering exclusive and prime photography.
+|64MP|8MP|2MP|
+---|---|---
+|Main|Ultra-wide|Mono|
