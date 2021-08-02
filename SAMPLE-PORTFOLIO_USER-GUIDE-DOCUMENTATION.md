@@ -15,3 +15,7 @@ The rear camera is integrated with 64MP, 8MP and 2MP offering exclusive and prim
 |64MP|8MP|2MP|
 ---|---|---
 |Main|Ultra-wide|Mono|
+### Processor
+Qualcom® Snaprdragon™ 720G with 8GB RAM and 256GB ROM. The octa-core processor offers enhanced speed with a combination of features.
+The 8GB RAM boasts you to run multiple applications simultaneously with low battery consumption.
+### FastCharging Battery
