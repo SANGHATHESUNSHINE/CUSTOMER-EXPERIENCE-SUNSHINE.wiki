@@ -21,4 +21,5 @@ The 8GB RAM boasts you to run multiple applications simultaneously with low batt
 ### FastCharging Battery
 *33W Flash Charge restores your battery to 60% before you finish your tea break, within 30 minutes*.
 You can use your large capacity battery of 4000mAh the whole day video shooting or playing music and taking pictures.
- ![This is an image of Vivo V20 Smartphone](https://github.com/SANGHATHESUNSHINE/CUSTOMER-EXPERIENCE-SUNSHINE/blob/main/vivo-v20.JPG)
+ !
+[This is an image of Vivo V20 Smartphone](https://github.com/SANGHATHESUNSHINE/CUSTOMER-EXPERIENCE-SUNSHINE/blob/main/vivo-v20.JPG)
