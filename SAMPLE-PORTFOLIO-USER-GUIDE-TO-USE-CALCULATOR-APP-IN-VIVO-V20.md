@@ -1,4 +1,4 @@
-TABLE OF CONTENTS
+**TABLE OF CONTENTS**
 1. [INTRODUCTION](#INTRODUCTION-TO-THE-CALCULATOR-APP)
 
 1.1 [How to open the Calculator App](##How-to-open-the-Calculator-App)
