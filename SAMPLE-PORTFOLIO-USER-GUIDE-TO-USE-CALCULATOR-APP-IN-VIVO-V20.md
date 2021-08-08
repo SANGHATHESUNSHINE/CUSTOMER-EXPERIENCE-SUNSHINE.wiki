@@ -24,4 +24,4 @@ This aims to inform about the usage of the calculator app in the Vivo V20 model.
 * Insert the number you want to subtract from
 * Then click on "-"
 * After this, you can insert the number for subtracting and then press "="
-If you want to subtract further numbers then continue clicking "-" and inserting numbers till the last number and finally press "=" for final results.
+* If you want to subtract further numbers then continue clicking "-" and inserting numbers till the last number and finally press "=" for final results.
