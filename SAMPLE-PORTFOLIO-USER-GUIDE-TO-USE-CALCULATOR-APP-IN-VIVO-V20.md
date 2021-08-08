@@ -4,7 +4,7 @@ TABLE OF CONTENTS
 1.2 [How to sum up numbers using the standard calculator](##How-to-sum-up-numbers-using-the-standard-calculator)
 1.3 [How to subtract numbers](##How-to-subtract-numbers)
 
-#INTRODUCTION TO THE CALCULATOR APP
+# **INTRODUCTION TO THE CALCULATOR APP**
 This aims to inform about the usage of the calculator app in the Vivo V20 model. Here you will get guidance for adding, subtracting, multiplying and dividing numbers using the calculator app in your smartphone.
 ## How to open the Calculator App
 * Slide the home screen above
@@ -12,11 +12,11 @@ This aims to inform about the usage of the calculator app in the Vivo V20 model.
 
 ![Calculator app icon in Vivo V20](https://github.com/SANGHATHESUNSHINE/CUSTOMER-EXPERIENCE-SUNSHINE/blob/main/CALC%20APP.JPG)
 
-## How to sum up numbers using the standard calculator
+## **How to sum up numbers using the standard calculator**
 * Click on the first number for the addition
 * Then press "+" sign
 * Insert another number and click "=" and you will get the results
-## How to subtract numbers
+## **How to subtract numbers**
 * Insert the number you want to subtract from
 * Then click on "-"
 * After this, you can insert the number for subtracting and then press "="
