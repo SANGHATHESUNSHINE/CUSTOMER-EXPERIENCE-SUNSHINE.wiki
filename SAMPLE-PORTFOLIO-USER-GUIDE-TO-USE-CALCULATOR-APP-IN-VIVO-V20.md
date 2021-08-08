@@ -2,8 +2,11 @@ TABLE OF CONTENTS
 1. [INTRODUCTION](#INTRODUCTION-TO-THE-CALCULATOR-APP)
 
 1.1 [How to open the Calculator App](##How-to-open-the-Calculator-App)
+
 1.2 [How to sum up numbers using the standard calculator](##How-to-sum-up-numbers-using-the-standard-calculator)
+
 1.3 [How to subtract numbers](##How-to-subtract-numbers)
+
 
 # **INTRODUCTION TO THE CALCULATOR APP**
 This aims to inform about the usage of the calculator app in the Vivo V20 model. Here you will get guidance for adding, subtracting, multiplying and dividing numbers using the calculator app in your smartphone.
