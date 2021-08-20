@@ -32,3 +32,9 @@ For further assistance, you might visit the following link for learning the use 
          <img src="https://img.youtube.com/vi/_7Jb4Fk1QTE/0.jpg" style="width:100%;">
       </a>
 </div>
+##**How to multiply numbers**
+*Input the first number
+*Then click on "*"
+* Insert the second number and then click on "="
+*For continuing multiplication of numbers, again click on "*" and insert numbers you want to multiply
+ 
